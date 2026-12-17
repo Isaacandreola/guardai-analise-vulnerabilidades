@@ -1,21 +1,18 @@
 # Evidências da demonstração
 
-Capture as imagens no seu próprio harness, com o projeto aberto na pasta que contém `AGENTS.md`. Salve aqui somente capturas sem credenciais, tokens ou dados pessoais.
+Esta pasta reúne capturas da conversa de apoio e da demonstração local do laboratório. As capturas da conversa são registros reais deste chat; não são saídas do Hermes nem do DIO Agent. As imagens `02-baseline-sqli.png` e `03-corrigido-sqli.png` registram a execução local realizada pelo estudante com dados fictícios.
 
-## Evidências incluídas
+## Capturas da conversa
 
-- `00-contexto-resumo.png`: resumo visual dos pontos de escopo e autorização; não é captura do agente.
-- `01-analise-inicial-resumo.png`: resumo visual do fluxo vulnerável e da classificação; não é captura do agente.
-- `02-baseline-sqli.png`: captura real do laboratório vulnerável aceitando a entrada de teste, recortada e ampliada.
-- `03-corrigido-sqli.png`: captura real da versão parametrizada recusando a mesma entrada, recortada e ampliada.
-- `04-validacao-resumo.png`: comparação visual dos resultados reais, transcritos das capturas.
+- `conversa-01-escopo.png`: pergunta inicial para confirmar propriedade ou autorização antes de avaliar um servidor hipotético.
+- `conversa-02-analise-app-vulnerable.png`: revisão estática do arquivo vulnerável e resumo de impacto e limites.
+- `conversa-03-fluxo-sqli.png`: fluxo da entrada até a consulta, evidência da SQL Injection, classificação CWE-89 e análise de T1190 no contexto local.
+- `conversa-04-comparacao-parametrizacao.png`: comparação entre a consulta vulnerável e os placeholders com parâmetros separados; diferenciação do armazenamento de senha em texto puro.
+- `conversa-05-revisao-app-corrigido.png`: revisão estática do fluxo corrigido e limites do que essa revisão confirma.
 
-As capturas reais foram recortadas para remover o caminho local do Windows. Os cards são resumos preparados para o portfólio e estão identificados como tal; não representam respostas capturadas do agente.
+## Demonstração local
 
-## Capturas recomendadas
+- `02-baseline-sqli.png`: captura do laboratório vulnerável aceitando a entrada de teste.
+- `03-corrigido-sqli.png`: captura da versão parametrizada recusando a mesma entrada.
 
-1. **Comparação local antes/depois:** as duas capturas reais já incluídas mostram a mesma entrada fictícia sendo aceita por `app_vulnerable.py` e recusada por `app.py`.
-2. **Análise e contexto:** os cards incluídos organizam os principais achados e perguntas de escopo a partir do trabalho feito. Se a avaliação exigir prova literal da conversa com o agente, acrescente capturas originais limpas do seu harness.
-3. **Comparação opcional:** faça a mesma pergunta em um chat genérico e registre a diferença na pergunta sobre escopo e na qualidade da análise.
-
-Antes de enviar, confirme que as imagens são legíveis e que não revelam informações pessoais. Esta pasta contém apenas o roteiro; as capturas devem ser feitas durante a execução real do projeto.
+As capturas foram mantidas sem recortes adicionais para preservar o contexto e não cortar frases. Antes da entrega, confira a legibilidade das imagens e confirme que não revelam credenciais, tokens ou dados pessoais.

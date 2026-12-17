@@ -59,7 +59,7 @@ As referências técnicas estão em `agent/knowledge/security-basics.md`.
 
 ## Evidências para a entrega
 
-O roteiro em [`evidence/README.md`](evidence/README.md) lista as capturas sugeridas: análise inicial, perguntas de contexto, revisão após a correção e comparação com um chat genérico. Capture as conversas no seu próprio harness; não inclua credenciais, tokens nem dados pessoais.
+As capturas disponíveis estão descritas em [`evidence/README.md`](evidence/README.md). Elas incluem a conversa de apoio com revisões estáticas e a demonstração local antes/depois, feita com dados fictícios. As capturas da conversa documentam este chat e não são saídas do Hermes nem do DIO Agent.
 
 ## Arquivos centrais
 
@@ -87,3 +87,4 @@ git push -u origin main
 ```
 
 Confira se o repositório está público, se o README aparece na página inicial e se o link enviado é o da página do repositório.
+
